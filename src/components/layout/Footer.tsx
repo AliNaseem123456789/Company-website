@@ -1,3 +1,4 @@
+import { forwardRef } from "react";
 import { Link } from "react-router-dom";
 import { Mail, Phone, MapPin, Linkedin, Twitter, Github } from "lucide-react";
 
@@ -24,9 +25,9 @@ const footerLinks = {
   ],
 };
 
-export function Footer() {
+export const Footer = forwardRef<HTMLElement>(function Footer(_, ref) {
   return (
-    <footer className="bg-secondary/50 border-t border-border">
+    <footer ref={ref} className="bg-secondary/50 border-t border-border">
       <div className="container-tight section-padding">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Brand Column */}
@@ -155,4 +156,4 @@ export function Footer() {
       </div>
     </footer>
   );
-}
+});
