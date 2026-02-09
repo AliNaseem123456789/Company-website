@@ -1,11 +1,12 @@
+import { forwardRef } from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { ArrowRight, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-export function CTASection() {
+export const CTASection = forwardRef<HTMLElement>(function CTASection(_, ref) {
   return (
-    <section className="section-padding relative overflow-hidden">
+    <section ref={ref} className="section-padding relative overflow-hidden">
       <div className="container-tight">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -93,4 +94,4 @@ export function CTASection() {
       </div>
     </section>
   );
-}
+});
