@@ -1,4 +1,4 @@
-import { useState, useEffect, forwardRef } from "react";
+import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
@@ -13,7 +13,7 @@ const navLinks = [
   { href: "/contact", label: "Contact" },
 ];
 
-export const Navbar = forwardRef<HTMLElement>(function Navbar(_, ref) {
+export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const location = useLocation();
@@ -32,7 +32,6 @@ export const Navbar = forwardRef<HTMLElement>(function Navbar(_, ref) {
 
   return (
     <header
-      ref={ref}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
           ? "bg-background/80 backdrop-blur-xl border-b border-border/50 shadow-lg shadow-black/5"
@@ -117,4 +116,4 @@ export const Navbar = forwardRef<HTMLElement>(function Navbar(_, ref) {
       </nav>
     </header>
   );
-});
+}
