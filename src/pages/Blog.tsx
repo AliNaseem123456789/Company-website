@@ -28,7 +28,7 @@ const blogPosts = [
     author: "Marketing Team",
     date: "Jan 28, 2025",
     readTime: "8 min read",
-    image: "from-blue-500 to-cyan-500",
+    image: "from-[#0072C6] to-[#0A68B5]",
     featured: true,
   },
   {
@@ -40,7 +40,7 @@ const blogPosts = [
     author: "Engineering Team",
     date: "Jan 20, 2025",
     readTime: "12 min read",
-    image: "from-violet-500 to-purple-500",
+    image: "from-[#013A67] to-[#0072C6]",
     featured: true,
   },
   {
@@ -52,7 +52,7 @@ const blogPosts = [
     author: "Security Team",
     date: "Jan 15, 2025",
     readTime: "10 min read",
-    image: "from-emerald-500 to-green-500",
+    image: "from-[#0A68B5] to-[#013A67]",
     featured: false,
   },
   {
@@ -64,7 +64,7 @@ const blogPosts = [
     author: "DevOps Team",
     date: "Jan 10, 2025",
     readTime: "9 min read",
-    image: "from-primary to-accent",
+    image: "from-[#0072C6] to-[#013A67]",
     featured: false,
   },
   {
@@ -76,7 +76,7 @@ const blogPosts = [
     author: "Training Team",
     date: "Jan 5, 2025",
     readTime: "15 min read",
-    image: "from-pink-500 to-rose-500",
+    image: "from-[#013A67] to-[#0A68B5]",
     featured: false,
   },
   {
@@ -88,7 +88,7 @@ const blogPosts = [
     author: "Infrastructure Team",
     date: "Dec 28, 2024",
     readTime: "7 min read",
-    image: "from-orange-500 to-red-500",
+    image: "from-[#0A68B5] to-[#0072C6]",
     featured: false,
   },
   {
@@ -100,7 +100,7 @@ const blogPosts = [
     author: "Marketing Team",
     date: "Dec 20, 2024",
     readTime: "6 min read",
-    image: "from-blue-500 to-cyan-500",
+    image: "from-[#0072C6] to-[#0A68B5]",
     featured: false,
   },
   {
@@ -112,7 +112,7 @@ const blogPosts = [
     author: "Engineering Team",
     date: "Dec 15, 2024",
     readTime: "11 min read",
-    image: "from-primary to-accent",
+    image: "from-[#0072C6] to-[#013A67]",
     featured: false,
   },
   {
@@ -124,7 +124,7 @@ const blogPosts = [
     author: "Engineering Team",
     date: "Dec 10, 2024",
     readTime: "8 min read",
-    image: "from-violet-500 to-purple-500",
+    image: "from-[#013A67] to-[#0072C6]",
     featured: false,
   },
 ];

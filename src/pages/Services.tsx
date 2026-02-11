@@ -23,7 +23,7 @@ const services = [
     title: "SEO & Digital Marketing",
     subtitle: "Dominate Search Rankings",
     description: "Data-driven SEO strategies and comprehensive digital marketing campaigns that deliver measurable results and qualified leads.",
-    gradient: "from-blue-500 to-cyan-500",
+    gradient: "from-[#0072C6] to-[#0A68B5]",
     features: [
       "Technical SEO Audits",
       "Content Strategy & Creation",
@@ -45,7 +45,7 @@ const services = [
     title: "Website & Web Application Development",
     subtitle: "Modern Digital Experiences",
     description: "Custom websites and web applications built with cutting-edge technologies. Scalable, secure, and designed for optimal performance.",
-    gradient: "from-violet-500 to-purple-500",
+    gradient: "from-[#013A67] to-[#0072C6]",
     features: [
       "Custom Web Applications",
       "E-commerce Solutions",
@@ -67,7 +67,7 @@ const services = [
     title: "Network Solutions & Infrastructure",
     subtitle: "Enterprise Connectivity",
     description: "Enterprise-grade network infrastructure design, implementation, and management for optimal connectivity and business continuity.",
-    gradient: "from-orange-500 to-red-500",
+    gradient: "from-[#0A68B5] to-[#013A67]",
     features: [
       "Network Design & Architecture",
       "Infrastructure Setup",
@@ -89,7 +89,7 @@ const services = [
     title: "Firewall & Cybersecurity Solutions",
     subtitle: "Protect Your Business",
     description: "Comprehensive security solutions including advanced firewall implementation, threat detection, and security audits.",
-    gradient: "from-emerald-500 to-green-500",
+    gradient: "from-[#013A67] to-[#0A68B5]",
     features: [
       "Firewall Configuration",
       "Penetration Testing",
@@ -111,7 +111,7 @@ const services = [
     title: "DevOps & Software Engineering",
     subtitle: "Streamline Development",
     description: "Modernize your development workflow with CI/CD pipelines, infrastructure as code, and cloud-native architecture.",
-    gradient: "from-primary to-accent",
+    gradient: "from-[#0072C6] to-[#013A67]",
     features: [
       "CI/CD Pipeline Setup",
       "Infrastructure as Code",
@@ -133,7 +133,7 @@ const services = [
     title: "AWS & Cloud Training Programs",
     subtitle: "Level Up Your Skills",
     description: "Industry-recognized certification programs and hands-on training for AWS, DevOps, and cloud technologies.",
-    gradient: "from-pink-500 to-rose-500",
+    gradient: "from-[#0A68B5] to-[#0072C6]",
     features: [
       "AWS Certification Prep",
       "DevOps Training",
