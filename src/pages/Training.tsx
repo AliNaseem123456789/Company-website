@@ -26,7 +26,7 @@ const courses = [
     description: "Master AWS cloud architecture and prepare for the AWS Solutions Architect certification.",
     topics: ["EC2 & Compute", "VPC & Networking", "S3 & Storage", "IAM & Security", "Database Services", "Serverless"],
     icon: Cloud,
-    gradient: "from-orange-500 to-yellow-500",
+    gradient: "from-[#0072C6] to-[#0A68B5]",
   },
   {
     title: "DevOps Engineering",
@@ -35,7 +35,7 @@ const courses = [
     description: "Learn CI/CD, infrastructure as code, and modern DevOps practices used by top tech companies.",
     topics: ["CI/CD Pipelines", "Docker & Kubernetes", "Terraform", "Jenkins", "Monitoring", "GitOps"],
     icon: Code,
-    gradient: "from-primary to-accent",
+    gradient: "from-[#013A67] to-[#0072C6]",
   },
   {
     title: "AWS Cloud Practitioner",
@@ -44,7 +44,7 @@ const courses = [
     description: "Perfect for beginners. Get a comprehensive introduction to AWS cloud fundamentals.",
     topics: ["Cloud Concepts", "AWS Services", "Security", "Pricing", "Support", "Best Practices"],
     icon: Server,
-    gradient: "from-emerald-500 to-teal-500",
+    gradient: "from-[#0A68B5] to-[#013A67]",
   },
 ];
 
