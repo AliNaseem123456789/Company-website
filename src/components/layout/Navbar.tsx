@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logo from "@/assets/logo-3s-smart-solutions.png";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -42,10 +43,7 @@ export function Navbar() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center shadow-lg shadow-primary/30 group-hover:shadow-primary/50 transition-shadow">
-              <span className="text-white font-bold text-xl">L</span>
-            </div>
-            <span className="text-xl font-bold text-foreground">Lovable</span>
+            <img src={logo} alt="3S Smart Solutions" className="h-12 w-auto" />
           </Link>
 
           {/* Desktop Navigation */}
