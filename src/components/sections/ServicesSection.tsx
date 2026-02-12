@@ -12,20 +12,6 @@ import {
 
 const services = [
   {
-    icon: Search,
-    title: "SEO & Digital Marketing",
-    description: "Dominate search rankings and drive qualified traffic with data-driven SEO strategies and comprehensive digital marketing campaigns.",
-    href: "/services#seo",
-    gradient: "from-[#0072C6] to-[#0A68B5]",
-  },
-  {
-    icon: Code2,
-    title: "Web Development",
-    description: "Custom websites and web applications built with cutting-edge technologies. Scalable, secure, and designed for performance.",
-    href: "/services#web",
-    gradient: "from-[#013A67] to-[#0072C6]",
-  },
-  {
     icon: Network,
     title: "Network Solutions",
     description: "Enterprise-grade network infrastructure design, implementation, and management for optimal connectivity and performance.",
@@ -33,11 +19,25 @@ const services = [
     gradient: "from-[#0A68B5] to-[#013A67]",
   },
   {
+    icon: Search,
+    title: "SEO & Digital Marketing",
+    description: "Dominate search rankings and drive qualified traffic with data-driven SEO strategies and comprehensive digital marketing campaigns.",
+    href: "/services#seo",
+    gradient: "from-[#0072C6] to-[#0A68B5]",
+  },
+  {
     icon: Shield,
     title: "Cybersecurity",
     description: "Protect your business with advanced firewall solutions, threat detection, and comprehensive security audits.",
     href: "/services#security",
     gradient: "from-[#013A67] to-[#0A68B5]",
+  },
+  {
+    icon: Code2,
+    title: "Web Development",
+    description: "Custom websites and web applications built with cutting-edge technologies. Scalable, secure, and designed for performance.",
+    href: "/services#web",
+    gradient: "from-[#013A67] to-[#0072C6]",
   },
   {
     icon: Cloud,
