@@ -7,6 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CTASection } from "@/components/sections/CTASection";
+import { blogPosts } from "@/data/blogContent";
 
 const categories = [
   "All",
@@ -16,117 +17,6 @@ const categories = [
   "DevOps",
   "Cloud & AWS",
   "Networking",
-];
-
-const blogPosts = [
-  {
-    slug: "top-seo-strategies-2025",
-    title: "Top SEO Strategies for New York Businesses in 2025",
-    excerpt:
-      "Discover the latest search engine optimization techniques that are helping NYC businesses dominate local and national search rankings.",
-    category: "SEO",
-    author: "Marketing Team",
-    date: "Jan 28, 2025",
-    readTime: "8 min read",
-    image: "from-[#0072C6] to-[#0A68B5]",
-    featured: true,
-  },
-  {
-    slug: "react-vs-nextjs-enterprise",
-    title: "React vs Next.js: Choosing the Right Framework for Enterprise Apps",
-    excerpt:
-      "A comprehensive comparison of React and Next.js for building scalable enterprise web applications with performance benchmarks.",
-    category: "Web Development",
-    author: "Engineering Team",
-    date: "Jan 20, 2025",
-    readTime: "12 min read",
-    image: "from-[#013A67] to-[#0072C6]",
-    featured: true,
-  },
-  {
-    slug: "zero-trust-security-model",
-    title: "Implementing Zero Trust Security for Small Businesses",
-    excerpt:
-      "Learn how to protect your business with a zero trust architecture — even on a limited budget. Practical steps for SMBs.",
-    category: "Cybersecurity",
-    author: "Security Team",
-    date: "Jan 15, 2025",
-    readTime: "10 min read",
-    image: "from-[#0A68B5] to-[#013A67]",
-    featured: false,
-  },
-  {
-    slug: "cicd-pipeline-best-practices",
-    title: "CI/CD Pipeline Best Practices for Faster, Safer Deployments",
-    excerpt:
-      "Streamline your release process with modern CI/CD patterns including GitOps, canary deployments, and automated rollbacks.",
-    category: "DevOps",
-    author: "DevOps Team",
-    date: "Jan 10, 2025",
-    readTime: "9 min read",
-    image: "from-[#0072C6] to-[#013A67]",
-    featured: false,
-  },
-  {
-    slug: "aws-certification-guide-2025",
-    title: "The Complete AWS Certification Roadmap for 2025",
-    excerpt:
-      "From Cloud Practitioner to Solutions Architect Professional — plan your AWS certification journey with our step-by-step guide.",
-    category: "Cloud & AWS",
-    author: "Training Team",
-    date: "Jan 5, 2025",
-    readTime: "15 min read",
-    image: "from-[#013A67] to-[#0A68B5]",
-    featured: false,
-  },
-  {
-    slug: "network-performance-optimization",
-    title: "5 Network Performance Fixes That Reduce Latency by 60%",
-    excerpt:
-      "Real-world network optimization strategies used by our engineers to dramatically improve enterprise connectivity and uptime.",
-    category: "Networking",
-    author: "Infrastructure Team",
-    date: "Dec 28, 2024",
-    readTime: "7 min read",
-    image: "from-[#0A68B5] to-[#0072C6]",
-    featured: false,
-  },
-  {
-    slug: "local-seo-google-business",
-    title: "Local SEO: How to Rank #1 on Google Maps in NYC",
-    excerpt:
-      "Step-by-step guide to optimizing your Google Business Profile and local citations to attract more customers in New York City.",
-    category: "SEO",
-    author: "Marketing Team",
-    date: "Dec 20, 2024",
-    readTime: "6 min read",
-    image: "from-[#0072C6] to-[#0A68B5]",
-    featured: false,
-  },
-  {
-    slug: "kubernetes-vs-docker-swarm",
-    title: "Kubernetes vs Docker Swarm: Which Container Orchestration to Choose?",
-    excerpt:
-      "An in-depth technical comparison to help you pick the right orchestration tool for your microservices architecture.",
-    category: "DevOps",
-    author: "Engineering Team",
-    date: "Dec 15, 2024",
-    readTime: "11 min read",
-    image: "from-[#0072C6] to-[#013A67]",
-    featured: false,
-  },
-  {
-    slug: "website-speed-optimization",
-    title: "Website Speed Optimization: Core Web Vitals Checklist",
-    excerpt:
-      "Improve your Core Web Vitals scores with this actionable checklist covering LCP, FID, and CLS optimization techniques.",
-    category: "Web Development",
-    author: "Engineering Team",
-    date: "Dec 10, 2024",
-    readTime: "8 min read",
-    image: "from-[#013A67] to-[#0072C6]",
-    featured: false,
-  },
 ];
 
 const Blog = () => {
@@ -204,39 +94,43 @@ const Blog = () => {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.5, delay: index * 0.1 }}
-                    className="group relative rounded-2xl border border-border bg-card overflow-hidden hover:border-primary/30 transition-all duration-300"
                   >
-                    <div
-                      className={`h-48 bg-gradient-to-br ${post.image} opacity-80 group-hover:opacity-100 transition-opacity`}
-                    />
-                    <div className="p-6">
-                      <Badge variant="secondary" className="mb-3">
-                        <Tag size={12} className="mr-1" />
-                        {post.category}
-                      </Badge>
-                      <h3 className="text-xl font-bold mb-3 group-hover:text-primary transition-colors">
-                        {post.title}
-                      </h3>
-                      <p className="text-muted-foreground mb-4 line-clamp-2">
-                        {post.excerpt}
-                      </p>
-                      <div className="flex items-center justify-between">
-                        <div className="flex items-center gap-4 text-sm text-muted-foreground">
-                          <span className="flex items-center gap-1">
-                            <User size={14} />
-                            {post.author}
-                          </span>
-                          <span className="flex items-center gap-1">
-                            <Calendar size={14} />
-                            {post.date}
-                          </span>
-                          <span className="flex items-center gap-1">
-                            <Clock size={14} />
-                            {post.readTime}
-                          </span>
+                    <Link
+                      to={`/blog/${post.slug}`}
+                      className="group block h-full rounded-2xl border border-border bg-card overflow-hidden hover:border-primary/30 transition-all duration-300"
+                    >
+                      <div
+                        className={`h-48 bg-gradient-to-br ${post.image} opacity-80 group-hover:opacity-100 transition-opacity`}
+                      />
+                      <div className="p-6">
+                        <Badge variant="secondary" className="mb-3">
+                          <Tag size={12} className="mr-1" />
+                          {post.category}
+                        </Badge>
+                        <h3 className="text-xl font-bold mb-3 group-hover:text-primary transition-colors">
+                          {post.title}
+                        </h3>
+                        <p className="text-muted-foreground mb-4 line-clamp-2">
+                          {post.excerpt}
+                        </p>
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center gap-4 text-sm text-muted-foreground">
+                            <span className="flex items-center gap-1">
+                              <User size={14} />
+                              {post.author}
+                            </span>
+                            <span className="flex items-center gap-1">
+                              <Calendar size={14} />
+                              {post.date}
+                            </span>
+                            <span className="flex items-center gap-1">
+                              <Clock size={14} />
+                              {post.readTime}
+                            </span>
+                          </div>
                         </div>
                       </div>
-                    </div>
+                    </Link>
                   </motion.article>
                 ))}
               </div>
@@ -258,33 +152,37 @@ const Blog = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.4, delay: index * 0.05 }}
-                  className="group rounded-2xl border border-border bg-card overflow-hidden hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300"
                 >
-                  <div
-                    className={`h-36 bg-gradient-to-br ${post.image} opacity-70 group-hover:opacity-90 transition-opacity`}
-                  />
-                  <div className="p-5">
-                    <Badge variant="secondary" className="mb-3 text-xs">
-                      <Tag size={10} className="mr-1" />
-                      {post.category}
-                    </Badge>
-                    <h3 className="text-lg font-bold mb-2 group-hover:text-primary transition-colors line-clamp-2">
-                      {post.title}
-                    </h3>
-                    <p className="text-muted-foreground text-sm mb-4 line-clamp-2">
-                      {post.excerpt}
-                    </p>
-                    <div className="flex items-center gap-3 text-xs text-muted-foreground">
-                      <span className="flex items-center gap-1">
-                        <Calendar size={12} />
-                        {post.date}
-                      </span>
-                      <span className="flex items-center gap-1">
-                        <Clock size={12} />
-                        {post.readTime}
-                      </span>
+                  <Link
+                    to={`/blog/${post.slug}`}
+                    className="group block h-full rounded-2xl border border-border bg-card overflow-hidden hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300"
+                  >
+                    <div
+                      className={`h-36 bg-gradient-to-br ${post.image} opacity-70 group-hover:opacity-90 transition-opacity`}
+                    />
+                    <div className="p-5">
+                      <Badge variant="secondary" className="mb-3 text-xs">
+                        <Tag size={10} className="mr-1" />
+                        {post.category}
+                      </Badge>
+                      <h3 className="text-lg font-bold mb-2 group-hover:text-primary transition-colors line-clamp-2">
+                        {post.title}
+                      </h3>
+                      <p className="text-muted-foreground text-sm mb-4 line-clamp-2">
+                        {post.excerpt}
+                      </p>
+                      <div className="flex items-center gap-3 text-xs text-muted-foreground">
+                        <span className="flex items-center gap-1">
+                          <Calendar size={12} />
+                          {post.date}
+                        </span>
+                        <span className="flex items-center gap-1">
+                          <Clock size={12} />
+                          {post.readTime}
+                        </span>
+                      </div>
                     </div>
-                  </div>
+                  </Link>
                 </motion.article>
               ))}
             </div>
