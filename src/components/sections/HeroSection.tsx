@@ -36,7 +36,7 @@ export function HeroSection() {
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-medium mb-8"
           >
             <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-            Trusted by 500+ Businesses Since 2019
+            Secure. Smart. Scalable Solutions.
           </motion.div>
 
           {/* Headline */}
@@ -46,8 +46,8 @@ export function HeroSection() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-balance mb-6"
           >
-            Transform Your Business with{" "}
-            <span className="gradient-text">Premium Tech Solutions</span>
+            Enterprise IT Services,{" "}
+            <span className="gradient-text">Built for Scale & Security</span>
           </motion.h1>
 
           {/* Subheadline */}
@@ -57,9 +57,9 @@ export function HeroSection() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8 text-balance"
           >
-            New York's leading technology partner for SEO, web development, 
-            cybersecurity, and cloud solutions. We deliver measurable results 
-            that drive growth.
+            3S Smart Solutions delivers end-to-end IT services — from network 
+            infrastructure and cybersecurity to DevOps automation and cloud 
+            training — empowering businesses to grow securely.
           </motion.p>
 
           {/* Benefits */}
