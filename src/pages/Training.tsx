@@ -14,6 +14,7 @@ import {
   Briefcase
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { ParticleField } from "@/components/ParticleField";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CTASection } from "@/components/sections/CTASection";
@@ -86,6 +87,7 @@ const Training = () => {
         {/* Hero Section */}
         <section className="relative pt-32 pb-20 overflow-hidden">
           <div className="hero-glow" />
+          <ParticleField variant="cloud" />
           <div className="container-tight relative z-10">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
