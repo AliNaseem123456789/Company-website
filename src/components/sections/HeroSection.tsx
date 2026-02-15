@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { ParticleField } from "@/components/ParticleField";
 
 const benefits = [
   "Enterprise-grade solutions",
@@ -14,17 +15,8 @@ export function HeroSection() {
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
       {/* Background Effects */}
       <div className="hero-glow" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,hsl(var(--background))_70%)]" />
-      
-      {/* Grid Pattern */}
-      <div 
-        className="absolute inset-0 opacity-[0.02]"
-        style={{
-          backgroundImage: `linear-gradient(hsl(var(--foreground)) 1px, transparent 1px),
-                           linear-gradient(90deg, hsl(var(--foreground)) 1px, transparent 1px)`,
-          backgroundSize: '60px 60px',
-        }}
-      />
+      <ParticleField variant="network" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,hsl(var(--background))_70%)]" style={{ zIndex: 2 }} />
 
       <div className="container-tight relative z-10">
         <div className="max-w-4xl mx-auto text-center">
@@ -125,8 +117,8 @@ export function HeroSection() {
       </div>
 
       {/* Floating Elements */}
-      <div className="absolute top-1/4 left-10 w-64 h-64 bg-primary/20 rounded-full blur-[100px] animate-glow-pulse" />
-      <div className="absolute bottom-1/4 right-10 w-64 h-64 bg-accent/20 rounded-full blur-[100px] animate-glow-pulse" style={{ animationDelay: '1.5s' }} />
+      <div className="absolute top-1/4 left-10 w-64 h-64 bg-primary/20 rounded-full blur-[100px] animate-glow-pulse" style={{ zIndex: 0 }} />
+      <div className="absolute bottom-1/4 right-10 w-64 h-64 bg-accent/20 rounded-full blur-[100px] animate-glow-pulse" style={{ animationDelay: '1.5s', zIndex: 0 }} />
     </section>
   );
 }

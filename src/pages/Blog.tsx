@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import { Calendar, Clock, ArrowRight, Tag, User, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { ParticleField } from "@/components/ParticleField";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CTASection } from "@/components/sections/CTASection";
@@ -37,6 +38,7 @@ const Blog = () => {
         {/* Hero */}
         <section className="relative pt-32 pb-20 overflow-hidden">
           <div className="hero-glow" />
+          <ParticleField variant="data" />
           <div className="container-tight relative z-10">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
