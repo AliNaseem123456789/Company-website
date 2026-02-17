@@ -7,6 +7,7 @@ export type ParticleVariant =
   | "signal"     // Contact: radiating signal waves
   | "cloud"      // Training: floating cloud clusters
   | "data"       // Blog: matrix-style falling data streams
+  | "matrix"     // About & Contact: matrix rain effect
   ;
 
 interface Particle {
@@ -107,6 +108,15 @@ export function ParticleField({ variant, className = "", particleCount }: Partic
         base.vy = Math.random() * 2 + 0.5;
         base.size = Math.random() * 2 + 0.5;
         base.alpha = Math.random() * 0.4 + 0.1;
+        break;
+      case "matrix":
+        base.x = (i % Math.ceil(Math.sqrt(getCount()))) * (w / Math.ceil(Math.sqrt(getCount()))) + Math.random() * 10;
+        base.y = Math.random() * h;
+        base.vx = 0;
+        base.vy = Math.random() * 3 + 1;
+        base.size = Math.random() * 2 + 1;
+        base.alpha = Math.random() * 0.8 + 0.2;
+        base.hue = 160 + Math.random() * 30; // green hue for matrix
         break;
     }
     return base;
@@ -213,6 +223,20 @@ export function ParticleField({ variant, className = "", particleCount }: Partic
             }
             p.alpha = 0.15 + Math.sin(t * 2 + i) * 0.1;
             break;
+          case "matrix": {
+            p.y += p.vy;
+            // Slight horizontal wobble
+            p.x += Math.sin(t * 3 + i * 0.5) * 0.2;
+            if (p.y > H + 10) {
+              p.y = -Math.random() * 100;
+              p.vy = Math.random() * 3 + 1;
+            }
+            // Flickering effect
+            p.alpha = 0.3 + Math.sin(t * 5 + i * 2) * 0.3;
+            // Trail effect - vary size based on position
+            p.size = 1 + Math.sin(t + i) * 0.5;
+            break;
+          }
           default:
             p.x += p.vx;
             p.y += p.vy;
@@ -230,7 +254,7 @@ export function ParticleField({ variant, className = "", particleCount }: Partic
         }
 
         // Wrap around (for non-special variants)
-        if (variant !== "shield" && variant !== "data" && variant !== "signal") {
+        if (variant !== "shield" && variant !== "data" && variant !== "signal" && variant !== "matrix") {
           if (p.x < -10) p.x = W + 10;
           if (p.x > W + 10) p.x = -10;
           if (p.y < -10) p.y = H + 10;

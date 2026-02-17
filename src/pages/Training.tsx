@@ -240,7 +240,7 @@ const Training = () => {
                 Why Choose Us
               </span>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-6">
-                The Lovable <span className="gradient-text">Advantage</span>
+                The 3S Smart Solutions <span className="gradient-text">Advantage</span>
               </h2>
             </motion.div>
 
@@ -283,7 +283,7 @@ const Training = () => {
                 ))}
               </div>
               <blockquote className="text-2xl md:text-3xl font-medium mb-8">
-                "The AWS training at Lovable completely transformed my career. I went 
+                "The AWS training at 3S Smart Solutions completely transformed my career. I went 
                 from a junior developer to a Cloud Architect role with a 60% salary increase."
               </blockquote>
               <div className="flex items-center justify-center gap-4">
