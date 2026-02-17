@@ -57,7 +57,7 @@ const About = () => {
         {/* Hero Section */}
         <section className="relative pt-32 pb-20 overflow-hidden">
           <div className="hero-glow" />
-          <ParticleField variant="globe" />
+          <ParticleField variant="matrix" />
           <div className="container-tight relative z-10">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -102,7 +102,7 @@ const About = () => {
                 </h2>
                 <div className="space-y-4 text-muted-foreground">
                   <p>
-                    Founded in 2019 in the heart of New York City, Lovable began with 
+                    Founded in 2019 in the heart of New York City, 3S Smart Solutions began with 
                     a simple mission: to make premium technology solutions accessible 
                     to businesses of all sizes.
                   </p>

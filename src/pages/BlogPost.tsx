@@ -7,6 +7,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CTASection } from "@/components/sections/CTASection";
 import { blogPosts } from "@/data/blogContent";
+import { blogImages } from "@/data/blogImages";
 
 
 const BlogPost = () => {
@@ -89,6 +90,14 @@ const BlogPost = () => {
                   {post.readTime}
                 </span>
               </div>
+
+              {blogImages[post.slug] && (
+                <img 
+                  src={blogImages[post.slug]} 
+                  alt={post.title} 
+                  className="w-full max-h-[400px] object-cover rounded-2xl mt-8"
+                />
+              )}
             </motion.div>
           </div>
         </section>
@@ -148,9 +157,11 @@ const BlogPost = () => {
                     to={`/blog/${rp.slug}`}
                     className="group rounded-2xl border border-border bg-card overflow-hidden hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300"
                   >
-                    <div
-                      className={`h-32 bg-gradient-to-br ${rp.image} opacity-70 group-hover:opacity-90 transition-opacity`}
-                    />
+                    {blogImages[rp.slug] ? (
+                      <img src={blogImages[rp.slug]} alt={rp.title} className="h-32 w-full object-cover opacity-70 group-hover:opacity-90 transition-opacity" />
+                    ) : (
+                      <div className={`h-32 bg-gradient-to-br ${rp.image} opacity-70 group-hover:opacity-90 transition-opacity`} />
+                    )}
                     <div className="p-5">
                       <Badge variant="secondary" className="mb-3 text-xs">
                         {rp.category}

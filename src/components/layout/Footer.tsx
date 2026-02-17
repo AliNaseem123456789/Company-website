@@ -123,10 +123,10 @@ export function Footer() {
               <li className="flex items-center gap-3">
                 <Mail size={18} className="text-primary shrink-0" />
                 <a
-                  href="mailto:hello@lovable.dev"
+                  href="mailto:hello@3ssmartsolutions.com"
                   className="text-sm text-muted-foreground hover:text-primary transition-colors"
                 >
-                  hello@lovable.dev
+                  hello@3ssmartsolutions.com
                 </a>
               </li>
             </ul>

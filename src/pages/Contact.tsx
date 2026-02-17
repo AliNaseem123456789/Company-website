@@ -30,7 +30,7 @@ const contactInfo = [
   {
     icon: Mail,
     title: "Email Us",
-    details: ["hello@lovable.dev", "support@lovable.dev"],
+    details: ["hello@3ssmartsolutions.com", "support@3ssmartsolutions.com"],
   },
   {
     icon: Clock,
@@ -76,7 +76,7 @@ const Contact = () => {
         {/* Hero Section */}
         <section className="relative pt-32 pb-20 overflow-hidden">
           <div className="hero-glow" />
-          <ParticleField variant="signal" />
+          <ParticleField variant="matrix" />
           <div className="container-tight relative z-10">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -269,7 +269,7 @@ const Contact = () => {
                 {/* Why Choose Us */}
                 <div className="p-8 rounded-2xl bg-gradient-to-br from-primary to-accent text-white">
                   <h3 className="text-xl font-bold mb-6">
-                    Why Work With Lovable?
+                    Why Work With 3S Smart Solutions?
                   </h3>
                   <div className="space-y-4">
                     {[
