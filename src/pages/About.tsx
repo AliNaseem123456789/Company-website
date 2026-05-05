@@ -16,6 +16,9 @@ import { ParticleField } from "@/components/ParticleField";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CTASection } from "@/components/sections/CTASection";
+import { COMPANY } from "@/lib/company";
+import { SEO } from "@/components/SEO";
+import { LOCAL_BUSINESS_JSON_LD } from "@/lib/seo";
 
 const values = [
   {
@@ -41,7 +44,7 @@ const values = [
 ];
 
 const milestones = [
-  { year: "2019", event: "Founded in New York City" },
+  { year: "2019", event: "Founded in New York" },
   { year: "2020", event: "Expanded to 50+ clients" },
   { year: "2021", event: "Launched AWS Training Program" },
   { year: "2022", event: "Reached 200+ successful projects" },
@@ -52,6 +55,12 @@ const milestones = [
 const About = () => {
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title={`About | ${COMPANY.name}`}
+        description="Learn about 3S SMART SOLUTIONS STAR INC—our mission, values, and enterprise approach to IT services, cybersecurity, and cloud solutions in New York."
+        canonicalPath="/about"
+        jsonLd={LOCAL_BUSINESS_JSON_LD}
+      />
       <Navbar />
       <main>
         {/* Hero Section */}
@@ -67,7 +76,7 @@ const About = () => {
             >
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-medium mb-6">
                 <MapPin size={16} />
-                New York City
+                New York 11753
                 <span className="w-1 h-1 rounded-full bg-primary" />
                 <Calendar size={16} />
                 Est. 2019
@@ -102,9 +111,8 @@ const About = () => {
                 </h2>
                 <div className="space-y-4 text-muted-foreground">
                   <p>
-                    Founded in 2019 in the heart of New York City, 3S Smart Solutions began with 
-                    a simple mission: to make premium technology solutions accessible 
-                    to businesses of all sizes.
+                    Founded in 2019 in New York, {COMPANY.name} began with a simple mission: to
+                    make premium technology solutions accessible to businesses of all sizes.
                   </p>
                   <p>
                     What started as a small team of passionate technologists has grown 

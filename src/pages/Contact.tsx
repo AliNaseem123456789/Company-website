@@ -15,22 +15,25 @@ import { ParticleField } from "@/components/ParticleField";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { toast } from "sonner";
+import { COMPANY } from "@/lib/company";
+import { SEO } from "@/components/SEO";
+import { LOCAL_BUSINESS_JSON_LD } from "@/lib/seo";
 
 const contactInfo = [
   {
     icon: MapPin,
     title: "Visit Us",
-    details: ["New York, NY 10001", "United States"],
+    details: [COMPANY.addressLine],
   },
   {
     icon: Phone,
     title: "Call Us",
-    details: ["+1 (212) 555-1234", "Mon-Fri 9am-6pm EST"],
+    details: [COMPANY.phoneDisplay, "Mon-Fri 9am-6pm EST"],
   },
   {
     icon: Mail,
     title: "Email Us",
-    details: ["hello@3ssmartsolutions.com", "support@3ssmartsolutions.com"],
+    details: [COMPANY.email],
   },
   {
     icon: Clock,
@@ -71,6 +74,12 @@ const Contact = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title={`Contact | ${COMPANY.name}`}
+        description="Contact 3S SMART SOLUTIONS STAR INC for professional IT services in New York 11753, USA. Reach out for consulting, support, and project inquiries."
+        canonicalPath="/contact"
+        jsonLd={LOCAL_BUSINESS_JSON_LD}
+      />
       <Navbar />
       <main>
         {/* Hero Section */}
@@ -269,7 +278,7 @@ const Contact = () => {
                 {/* Why Choose Us */}
                 <div className="p-8 rounded-2xl bg-gradient-to-br from-primary to-accent text-white">
                   <h3 className="text-xl font-bold mb-6">
-                    Why Work With 3S Smart Solutions?
+                    Why Work With {COMPANY.name}?
                   </h3>
                   <div className="space-y-4">
                     {[

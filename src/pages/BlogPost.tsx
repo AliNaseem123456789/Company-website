@@ -8,6 +8,9 @@ import { Footer } from "@/components/layout/Footer";
 import { CTASection } from "@/components/sections/CTASection";
 import { blogPosts } from "@/data/blogContent";
 import { blogImages } from "@/data/blogImages";
+import { SEO } from "@/components/SEO";
+import { LOCAL_BUSINESS_JSON_LD, absoluteUrl } from "@/lib/seo";
+import { COMPANY } from "@/lib/company";
 
 
 const BlogPost = () => {
@@ -41,8 +44,27 @@ const BlogPost = () => {
     .filter((p) => p.category === post.category && p.slug !== post.slug)
     .slice(0, 3);
 
+  const canonicalPath = `/blog/${post.slug}`;
+  const articleJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: post.title,
+    description: post.metaDescription,
+    author: { "@type": "Organization", name: COMPANY.name },
+    publisher: { "@type": "Organization", name: COMPANY.name },
+    datePublished: post.date,
+    mainEntityOfPage: absoluteUrl(canonicalPath),
+  };
+
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title={`${post.title} | ${COMPANY.name}`}
+        description={post.metaDescription}
+        canonicalPath={canonicalPath}
+        ogType="article"
+        jsonLd={[LOCAL_BUSINESS_JSON_LD, articleJsonLd]}
+      />
       <Navbar />
       <main>
         {/* Hero */}
@@ -93,6 +115,8 @@ const BlogPost = () => {
 
               {blogImages[post.slug] && (
                 <img 
+                  loading="lazy"
+                  decoding="async"
                   src={blogImages[post.slug]} 
                   alt={post.title} 
                   className="w-full max-h-[400px] object-cover rounded-2xl mt-8"
@@ -158,7 +182,7 @@ const BlogPost = () => {
                     className="group rounded-2xl border border-border bg-card overflow-hidden hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300"
                   >
                     {blogImages[rp.slug] ? (
-                      <img src={blogImages[rp.slug]} alt={rp.title} className="h-32 w-full object-cover opacity-70 group-hover:opacity-90 transition-opacity" />
+                      <img loading="lazy" decoding="async" src={blogImages[rp.slug]} alt={rp.title} className="h-32 w-full object-cover opacity-70 group-hover:opacity-90 transition-opacity" />
                     ) : (
                       <div className={`h-32 bg-gradient-to-br ${rp.image} opacity-70 group-hover:opacity-90 transition-opacity`} />
                     )}

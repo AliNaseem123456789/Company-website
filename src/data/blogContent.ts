@@ -126,7 +126,7 @@ No amount of content will help if your technical SEO is broken. Ensure these fun
 
 SEO in 2025 demands a holistic approach combining technical excellence, authoritative content, and local optimization. New York businesses that invest in these strategies now will build a compounding advantage over competitors who rely solely on paid advertising.
 
-At **3S Smart Solutions**, we help NYC businesses implement data-driven SEO strategies that deliver measurable organic growth. [Contact us](/contact) for a free SEO audit.
+At **3S SMART SOLUTIONS STAR INC**, we help New York businesses implement data-driven SEO strategies that deliver measurable organic growth. [Contact us](/contact) for a free SEO audit.
     `,
   },
   {
@@ -252,7 +252,7 @@ React has zero vendor lock-in. Next.js is tightly coupled to Vercel's ecosystem,
 
 ## Our Recommendation
 
-At **3S Smart Solutions**, we use both technologies depending on the project:
+At **3S SMART SOLUTIONS STAR INC**, we use both technologies depending on the project:
 
 - **React (Vite)** for internal enterprise dashboards, admin panels, and SPAs
 - **Next.js** for client-facing websites, marketing pages, and content-driven applications
@@ -393,7 +393,7 @@ Don't just verify the user — verify that their device meets your security stan
 
 ## Get Started Today
 
-Zero Trust doesn't require a massive budget. Start with MFA, audit your permissions, and build from there. At **3S Smart Solutions**, we help small businesses implement practical, affordable Zero Trust architectures. [Schedule a free security assessment](/contact).
+Zero Trust doesn't require a massive budget. Start with MFA, audit your permissions, and build from there. At **3S SMART SOLUTIONS STAR INC**, we help small businesses implement practical, affordable Zero Trust architectures. [Schedule a free security assessment](/contact).
     `,
   },
   {
@@ -564,7 +564,7 @@ Canary Deploy (5%) → Monitor → Full Deploy
 
 ## Get Started
 
-At **3S Smart Solutions**, we design and implement production-grade CI/CD pipelines on AWS, GitHub Actions, and GitLab CI. [Let's automate your deployments](/contact).
+At **3S SMART SOLUTIONS STAR INC**, we design and implement production-grade CI/CD pipelines on AWS, GitHub Actions, and GitLab CI. [Let's automate your deployments](/contact).
     `,
   },
   {
@@ -711,7 +711,7 @@ After SAA, choose based on your career goals:
 
 ---
 
-## Train with 3S Smart Solutions
+## Train with 3S SMART SOLUTIONS STAR INC
 
 Our **AWS Cloud Training** program offers:
 
@@ -855,7 +855,7 @@ These five fixes work together. QoS prioritizes critical traffic, optimized DNS 
 
 Combined, our clients typically see a **40–60% reduction in latency** and a **99.9%+ uptime improvement**.
 
-Need help optimizing your network? [Contact 3S Smart Solutions](/contact) for a free network assessment.
+Need help optimizing your network? [Contact 3S SMART SOLUTIONS STAR INC](/contact) for a free network assessment.
     `,
   },
   {
@@ -942,7 +942,7 @@ Run your business through a citation audit tool (Moz Local, BrightLocal, or Whit
 
 - Business name spelled exactly the same everywhere
 - Suite/floor number formatted consistently
-- Phone number in the same format (prefer (212) 555-1234 format)
+- Phone number in the same format (use a consistent format everywhere)
 - Website URL consistent (www vs. non-www)
 
 ---
@@ -1000,14 +1000,14 @@ Add LocalBusiness schema to your website:
 {
   "@context": "https://schema.org",
   "@type": "ITCompany",
-  "name": "3S Smart Solutions",
-  "url": "https://3ssmartsolutions.com",
-  "telephone": "+1-XXX-XXX-XXXX",
+  "name": "3S SMART SOLUTIONS STAR INC",
+  "url": "https://3spros.com",
+  "telephone": "+1 753 474 3378",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "New York",
-    "addressRegion": "NY",
-    "addressCountry": "US"
+    "postalCode": "11753",
+    "addressCountry": "USA"
   },
   "areaServed": "New York Metropolitan Area",
   "priceRange": "$$"
@@ -1033,7 +1033,7 @@ Monitor these metrics monthly:
 
 ## Start Ranking Today
 
-Local SEO is a long-term investment with compounding returns. At **3S Smart Solutions**, we help NYC businesses dominate local search with proven strategies. [Get a free local SEO audit](/contact).
+Local SEO is a long-term investment with compounding returns. At **3S SMART SOLUTIONS STAR INC**, we help New York businesses dominate local search with proven strategies. [Get a free local SEO audit](/contact).
     `,
   },
   {
@@ -1189,7 +1189,7 @@ If you start with Swarm and need to migrate later:
 - Your team has (or will invest in) K8s expertise
 - You need the ecosystem (service mesh, advanced monitoring, GitOps)
 
-**Our stance at 3S Smart Solutions:** We recommend Kubernetes for most production workloads. The ecosystem, community, and managed service options make it the safer long-term bet. We use EKS (AWS) for most client projects. [Let us help you adopt Kubernetes](/contact).
+**Our stance at 3S SMART SOLUTIONS STAR INC:** We recommend Kubernetes for most production workloads. The ecosystem, community, and managed service options make it the safer long-term bet. We use EKS (AWS) for most client projects. [Let us help you adopt Kubernetes](/contact).
     `,
   },
   {
@@ -1345,7 +1345,7 @@ Set performance budgets and enforce them in CI/CD:
 
 ## Need Help?
 
-At **3S Smart Solutions**, we optimize websites for peak performance. Our engineering team has improved Core Web Vitals for dozens of clients, resulting in higher search rankings and better conversion rates. [Get a free performance audit](/contact).
+At **3S SMART SOLUTIONS STAR INC**, we optimize websites for peak performance. Our engineering team has improved Core Web Vitals for dozens of clients, resulting in higher search rankings and better conversion rates. [Get a free performance audit](/contact).
     `,
   },
 ];

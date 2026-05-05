@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="3S SMART SOLUTIONS STAR INC">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A68B5"/>
+      <stop offset="1" stop-color="#013A67"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="75%" cy="25%" r="70%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <g fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+    <text x="80" y="240" font-size="86" font-weight="800" letter-spacing="-1">3S</text>
+    <text x="80" y="330" font-size="54" font-weight="700">SMART SOLUTIONS STAR INC</text>
+    <text x="80" y="400" font-size="30" font-weight="500" opacity="0.9">Professional IT Solutions &amp; Technology Services in New York</text>
+    <text x="80" y="460" font-size="26" font-weight="500" opacity="0.85">New York 11753, USA • +1 753 474 3378 • cs@3spros.com</text>
+  </g>
+</svg>
+

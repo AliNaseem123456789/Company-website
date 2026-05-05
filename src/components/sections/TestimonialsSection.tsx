@@ -5,7 +5,7 @@ const testimonials = [
   {
     name: "Sarah Chen",
     role: "CTO, TechStart Inc",
-    content: "3S Smart Solutions transformed our entire digital presence. Our organic traffic increased by 340% in just 6 months. Their SEO expertise is unmatched.",
+    content: "3S SMART SOLUTIONS STAR INC transformed our entire digital presence. Our organic traffic increased by 340% in just 6 months. Their SEO expertise is unmatched.",
     rating: 5,
     image: null,
   },
@@ -45,7 +45,7 @@ export function TestimonialsSection() {
           </h2>
           <p className="text-lg text-muted-foreground">
             Don't just take our word for it. Here's what our clients have to say 
-            about working with 3S Smart Solutions.
+            about working with 3S SMART SOLUTIONS STAR INC.
           </p>
         </motion.div>
 

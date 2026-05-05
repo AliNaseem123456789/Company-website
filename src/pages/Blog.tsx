@@ -10,6 +10,9 @@ import { Footer } from "@/components/layout/Footer";
 import { CTASection } from "@/components/sections/CTASection";
 import { blogPosts } from "@/data/blogContent";
 import { blogImages } from "@/data/blogImages";
+import { SEO } from "@/components/SEO";
+import { LOCAL_BUSINESS_JSON_LD } from "@/lib/seo";
+import { COMPANY } from "@/lib/company";
 
 const categories = [
   "All",
@@ -34,6 +37,12 @@ const Blog = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title={`Blog | ${COMPANY.name}`}
+        description="Enterprise insights on IT services, cybersecurity, DevOps, cloud, and SEO for New York businesses—practical guides and technical resources."
+        canonicalPath="/blog"
+        jsonLd={LOCAL_BUSINESS_JSON_LD}
+      />
       <Navbar />
       <main>
         {/* Hero */}
@@ -103,7 +112,7 @@ const Blog = () => {
                       className="group block h-full rounded-2xl border border-border bg-card overflow-hidden hover:border-primary/30 transition-all duration-300"
                     >
                       {blogImages[post.slug] ? (
-                        <img src={blogImages[post.slug]} alt={post.title} className="h-48 w-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" />
+                        <img loading="lazy" decoding="async" src={blogImages[post.slug]} alt={post.title} className="h-48 w-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" />
                       ) : (
                         <div className={`h-48 bg-gradient-to-br ${post.image} opacity-80 group-hover:opacity-100 transition-opacity`} />
                       )}
@@ -163,7 +172,7 @@ const Blog = () => {
                     className="group block h-full rounded-2xl border border-border bg-card overflow-hidden hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5 transition-all duration-300"
                   >
                     {blogImages[post.slug] ? (
-                      <img src={blogImages[post.slug]} alt={post.title} className="h-36 w-full object-cover opacity-70 group-hover:opacity-90 transition-opacity" />
+                      <img loading="lazy" decoding="async" src={blogImages[post.slug]} alt={post.title} className="h-36 w-full object-cover opacity-70 group-hover:opacity-90 transition-opacity" />
                     ) : (
                       <div className={`h-36 bg-gradient-to-br ${post.image} opacity-70 group-hover:opacity-90 transition-opacity`} />
                     )}

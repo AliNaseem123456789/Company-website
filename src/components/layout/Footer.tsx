@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { Mail, Phone, MapPin, Linkedin, Twitter, Github } from "lucide-react";
-import logo from "@/assets/logo-3s-smart-solutions.png";
+import logo from "@/assets/Logo.png";
+import { COMPANY } from "@/lib/company";
 
 const footerLinks = {
   services: [
@@ -19,9 +20,9 @@ const footerLinks = {
     { label: "Contact", href: "/contact" },
   ],
   legal: [
-    { label: "Privacy Policy", href: "/privacy" },
-    { label: "Terms of Service", href: "/terms" },
-    { label: "Cookie Policy", href: "/cookies" },
+    { label: "Privacy Policy", href: "/privacy-policy" },
+    { label: "Terms & Conditions", href: "/terms-and-conditions" },
+    { label: "Cookie Policy", href: "/cookie-policy" },
   ],
 };
 
@@ -33,11 +34,12 @@ export function Footer() {
           {/* Brand Column */}
           <div className="space-y-6">
             <Link to="/" className="flex items-center gap-2">
-              <img src={logo} alt="3S Smart Solutions" className="h-12 w-auto" />
+              <img src={logo} alt={COMPANY.name} className="h-12 w-auto" />
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              Premium technology solutions for businesses that demand excellence. 
-              From SEO to cybersecurity, we deliver results that matter.
+              Premium technology solutions for businesses that demand
+              excellence. From SEO to cybersecurity, we deliver results that
+              matter.
             </p>
             <div className="flex items-center gap-4">
               <a
@@ -108,25 +110,25 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin size={18} className="text-primary mt-0.5 shrink-0" />
                 <span className="text-sm text-muted-foreground">
-                  New York, NY 10001<br />United States
+                  {COMPANY.addressLine}
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone size={18} className="text-primary shrink-0" />
                 <a
-                  href="tel:+12125551234"
+                  href={`tel:${COMPANY.phoneE164}`}
                   className="text-sm text-muted-foreground hover:text-primary transition-colors"
                 >
-                  +1 (212) 555-1234
+                  {COMPANY.phoneDisplay}
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={18} className="text-primary shrink-0" />
                 <a
-                  href="mailto:hello@3ssmartsolutions.com"
+                  href={`mailto:${COMPANY.email}`}
                   className="text-sm text-muted-foreground hover:text-primary transition-colors"
                 >
-                  hello@3ssmartsolutions.com
+                  {COMPANY.email}
                 </a>
               </li>
             </ul>
@@ -136,7 +138,7 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="mt-16 pt-8 border-t border-border flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} 3S Smart Solutions. All rights reserved.
+            © {new Date().getFullYear()} {COMPANY.name}. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
             {footerLinks.legal.map((link) => (

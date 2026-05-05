@@ -16,6 +16,9 @@ import { ParticleField } from "@/components/ParticleField";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CTASection } from "@/components/sections/CTASection";
+import { SEO } from "@/components/SEO";
+import { LOCAL_BUSINESS_JSON_LD } from "@/lib/seo";
+import { COMPANY } from "@/lib/company";
 
 const services = [
   {
@@ -155,6 +158,21 @@ const services = [
 const Services = () => {
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title={`IT Services New York | ${COMPANY.name}`}
+        description="Professional IT services in New York: network solutions, cybersecurity, DevOps, web development, SEO, and cloud training for businesses."
+        canonicalPath="/services"
+        jsonLd={[
+          LOCAL_BUSINESS_JSON_LD,
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            serviceType: "IT Services",
+            provider: { "@type": "LocalBusiness", name: COMPANY.name, url: COMPANY.website },
+            areaServed: "New York",
+          },
+        ]}
+      />
       <Navbar />
       <main>
         {/* Hero Section */}

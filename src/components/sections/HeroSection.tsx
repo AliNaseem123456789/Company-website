@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ParticleField } from "@/components/ParticleField";
+import { COMPANY } from "@/lib/company";
 
 const benefits = [
   "Enterprise-grade solutions",
@@ -49,7 +50,7 @@ export function HeroSection() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8 text-balance"
           >
-            3S Smart Solutions delivers end-to-end IT services — from network 
+            {COMPANY.name} delivers end-to-end IT services — from network 
             infrastructure and cybersecurity to DevOps automation and cloud 
             training — empowering businesses to grow securely.
           </motion.p>

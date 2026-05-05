@@ -18,6 +18,9 @@ import { ParticleField } from "@/components/ParticleField";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CTASection } from "@/components/sections/CTASection";
+import { COMPANY } from "@/lib/company";
+import { SEO } from "@/components/SEO";
+import { LOCAL_BUSINESS_JSON_LD } from "@/lib/seo";
 
 const courses = [
   {
@@ -82,6 +85,12 @@ const stats = [
 const Training = () => {
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title={`Cloud Training | ${COMPANY.name}`}
+        description="AWS and cloud training programs designed to accelerate careers—hands-on labs, certification prep, and practical DevOps skills in New York."
+        canonicalPath="/training"
+        jsonLd={LOCAL_BUSINESS_JSON_LD}
+      />
       <Navbar />
       <main>
         {/* Hero Section */}
@@ -240,7 +249,7 @@ const Training = () => {
                 Why Choose Us
               </span>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-6">
-                The 3S Smart Solutions <span className="gradient-text">Advantage</span>
+                The {COMPANY.name} <span className="gradient-text">Advantage</span>
               </h2>
             </motion.div>
 
@@ -283,7 +292,7 @@ const Training = () => {
                 ))}
               </div>
               <blockquote className="text-2xl md:text-3xl font-medium mb-8">
-                "The AWS training at 3S Smart Solutions completely transformed my career. I went 
+                "The AWS training at {COMPANY.name} completely transformed my career. I went 
                 from a junior developer to a Cloud Architect role with a 60% salary increase."
               </blockquote>
               <div className="flex items-center justify-center gap-4">

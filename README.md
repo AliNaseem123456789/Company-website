@@ -1,73 +1,46 @@
-# Welcome to your Lovable project
+## 3S SMART SOLUTIONS STAR INC Marketing Site
 
-## Project info
+This repository contains the marketing website for **3S SMART SOLUTIONS STAR INC**, an IT services and technology consulting company based in New York.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+The site is built as a single-page application with multiple routed pages (home, services, about, training, blog, contact, careers, case studies, and legal pages).
 
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
+### Tech stack
 
 - Vite
 - TypeScript
 - React
+- React Router
 - shadcn-ui
 - Tailwind CSS
 
-## How can I deploy this project?
+### Getting started
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+```sh
+npm install
+npm run dev
+```
 
-## Can I connect a custom domain to my Lovable project?
+The app will start on the port configured in `vite.config.ts` (default `8080` in this project).
 
-Yes, you can!
+### Production build
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+```sh
+npm run build
+npm run preview
+```
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+### Careers application backend
+
+The careers page posts applications (including resume uploads) to a backend API endpoint.  
+Configure and deploy the accompanying Node/Express server and set the appropriate environment variables for email delivery before using it in production.
+
+### SEO and structured data
+
+The site includes:
+
+- Per-page titles and meta descriptions
+- JSON-LD structured data for organization, local business, services, blog articles, and job postings
+- `robots.txt` and `sitemap.xml` in the `public` folder
+
+Update canonical URLs and any environment-specific configuration before going live.
+
